@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Soniaominyi" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:colorBackground">#121212</item>
+
+        <item name="colorSecondary">#00E676</item>
+        <item name="colorOnSecondary">#121212</item>
+
+        <item name="android:textColorPrimary">#FFFFFF</item>
+    </style>
+</resources>

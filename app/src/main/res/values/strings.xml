@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sonia ominiyi calculator</string>
+
+    <string-array name="calculator_modes">
+        <item>Standard &amp; Scientific</item>
+        <item>Matrix</item>
+        <item>Statistics</item>
+    </string-array>
+</resources>

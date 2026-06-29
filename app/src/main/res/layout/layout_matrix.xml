@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutMatrix"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:visibility="gone"
+    android:padding="8dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter 3x3 Matrix:"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/m00" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+        <EditText android:id="@+id/m01" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+        <EditText android:id="@+id/m02" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/m10" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+        <EditText android:id="@+id/m11" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+        <EditText android:id="@+id/m12" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/m20" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+        <EditText android:id="@+id/m21" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+        <EditText android:id="@+id/m22" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="0" android:inputType="numberDecimal|numberSigned" android:textColor="#FFFFFF" android:textColorHint="#66FFFFFF" android:backgroundTint="#00E676"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnCalcDeterminant"
+        style="@style/CalculatorButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Calculate Determinant" />
+</LinearLayout>
